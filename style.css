@@ -2,3 +2,6 @@
 
 /* NovaPulse three-game layout */
 .games{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}.game{display:flex;flex-direction:column}.game>img,.remember-art{width:100%;aspect-ratio:1/1;object-fit:cover}.remember-art{background:radial-gradient(circle at 50% 40%,#1d4b68,#10172a 70%);display:grid;place-items:center;padding:12%}.remember-art img{width:100%;height:auto;border-radius:22%;box-shadow:0 12px 35px #0007}.content{display:flex;flex-direction:column;align-items:flex-start;flex:1;padding:22px}.content .note{margin-top:auto}.content .button{margin:5px 0 0}.content h2{font-size:26px}@media(max-width:900px){.games{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.games{grid-template-columns:1fr}.game>img,.remember-art{aspect-ratio: 5/4}.remember-art{padding:10% 22%}.remember-art img{max-height:100%;object-fit:contain}}
+
+/* Full promotional posters: equal height at equal card width, no cropping on phones. */
+.game > img{width:100%;height:auto;aspect-ratio:1190/1322;object-fit:contain;background:#10172a}
