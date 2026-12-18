@@ -1,11 +1,11 @@
-PUBLICARE GRATUITĂ — GitHub Pages
-
-1. Înainte de publicare, alege o adresă de email publică de suport. Înlocuiește SUPPORT_EMAIL în support.html, stack-privacy.html și flappy-privacy.html (atât textul, cât și mailto).
-2. Verifică politicile de confidențialitate în raport cu codul final, inclusiv UMP, opțiunea de revocare a consimțământului, ATT dacă există tracking, configurația de vârstă, datele operatorului și retenția. Completează identitatea operatorului și detaliile de contact aplicabile. Nu publica politicile ca definitive înainte de această verificare.
-3. Creează cont la github.com. Creează repository PUBLIC numit EXACT username.github.io, înlocuind username cu numele contului tău GitHub.
-4. Încarcă fișierele din acest folder, inclusiv folderul assets, direct în rădăcina repository-ului (nu într-un subfolder games-site). Settings > Pages > Deploy from a branch > main > / (root) > Save.
-5. Deschide https://username.github.io/ și verifică toate linkurile. Verifică și https://username.github.io/app-ads.txt; trebuie să afișeze textul simplu. Compară linia cu fragmentul oferit de AdMob.
-6. Pentru App Store Connect, folosește adresa site-ului ca Marketing URL, /support.html ca Support URL și /stack-privacy.html, respectiv /flappy-privacy.html ca Privacy Policy URL. Leagă aplicațiile de listările publicate în AdMob și verifică app-ads.txt.
-7. După aprobare, înlocuiește mesajele Coming soon și imaginile promoționale cu linkurile oficiale de descărcare, dacă dorești.
-
-Site static, fără scripturi externe. Imaginile aprobate sunt ilustrații promoționale, nu capturi reale. Nu există linkuri App Store inventate. Numele de studio este provizoriu. Nu include secrete sau identificatori de unități de reclame.
+NOVAPULSE GAMES — SITE PRE-LANSARE · 18.12.2026
+1. Deschide index.html local pentru previzualizare. Adresa de suport aprobată: hulpoiemanuel@gmail.com.
+2. În GitHub, deschide repository-ul existent al site-ului. Încarcă fișierele din arhivă direct în rădăcina site-ului, inclusiv assets/ și .nojekyll. Nu șterge alte fișiere necesare. Dacă folosești altă ramură/folder de publicare, respectă acea configurație.
+3. Settings > Pages: verifică ramura și directorul publicat. URL-ul anterior https://hulpoiemanuel-coder.github.io a răspuns 404 la verificare. Confirmă adresa corectă și faptul că deployment-ul reușește.
+4. După publicare verifică pagina de start, cele trei politici, suport și app-ads.txt. Linia app-ads.txt a fost păstrată exact din site-ul anterior; confirm-o în My AdMob, nu presupune că este corectă pentru contul curent.
+5. În App Store Connect completează Marketing URL cu adresa publică confirmată; Support URL cu /support.html; Privacy Policy URL cu /flappy-privacy.html, /stack-privacy.html, respectiv /remember-privacy.html.
+6. Politicile sunt DRAFT. Înainte de lansare verifică identitatea operatorului, temeiurile prelucrării, retenția, drepturile, datele/prelucrările reale ale versiunilor finale și informațiile SDK. Finalizează UMP (în special REMEMBER), opțiunea de revocare, ATT dacă există tracking și setări de vârstă. Actualizează textele și data efectivă înainte de a le declara finale.
+7. App Store links vor fi adăugate numai după publicare. Nu există linkuri de descărcare fictive. Flappy și Stack: imagini promoționale; REMEMBER: iconița reală din Xcode. Site static fără scripturi de tracking proprii.
+Documentație: https://developer.apple.com/app-store/app-privacy-details/
+https://developers.google.com/admob/ios/privacy
+https://developers.google.com/admob/ios/privacy/data-disclosure
